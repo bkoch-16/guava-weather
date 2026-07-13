@@ -1,0 +1,6 @@
+project_id = "gp-e0a22c8d-0e50-4656-b1d8-c598adde4b92"
+name = "guava-weather"
+call_direction = "inbound"
+base_image = "python-sandbox:3.14"
+tier = "guava-seed"
+replicas = 1

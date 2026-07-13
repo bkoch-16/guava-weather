@@ -1,0 +1,5 @@
+[project]
+name = "guava-weather"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["guava-sdk", "httpx", "typing_extensions"]
